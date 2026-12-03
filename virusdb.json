@@ -1,462 +1,1011 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-03",
   "entries": [
     {
       "package": "com.nova.superkeyboard",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.colour.syuhgbvcff",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.funcolor.toucheffects",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.newyear.onekeyboard",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.sdkfj.uhbnji.dsfeff",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.beautyplus.excetwa.camera",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.hwcolor.jinbao.rollingicon",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.meme.rouijhhkl",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.tap.tap.duedd",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.messenger.sjdoifo",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.motionalapps.enentappstickers",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.freedowm.freescanner.wangzhescanner",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.onimagetouao.oceanwallpapers",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.asdka.asaa",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "con.greencleaner.tab",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "sadkljz.sf.dfga.as",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.amalidoc.pdfcamerascanner",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "coc.handy.translation",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.skysms.skymessage.messages",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "sda.ksanjaw.ksdk",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.freephotokey.easytouse.randomkeyboard",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.senvetir.heartpulse",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "skamdka.zmaawedw",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "io.scanner.pluss",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.sentivetiy.bloodrecordor",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.binggogo.bingogo",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.element.domain.myscanner",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.sayvoice.sunny.translator",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.nbgwdm.cuiziwallpaper",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "co.Photo.Custom.Keyboard",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.newnewwawawords.wordsnotebook",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "cut.myapp.photo",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.delux.Keyboard",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.xxlsbcmccz.litepocketwallpapers",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.with.nofear.myheart",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.certain.icdesktop.wallpaper",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.building.castle.bster",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.futureage.facelook",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.comeback.myside.sms",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.sybo.ggp.cam",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.declare.smsarr.message",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.Climate.sms",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.xw.supervpnfree",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.carefrendly.message.chat",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.docscannercamscanpaper",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.focusphoto.talent.editor",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.language.translate.desire.voicetranlate",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.nightsapp.translate.sentence",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.password.quickly.applock",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.styles.simple.photocollage.photos",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.unique.input.style.my.keyboard",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "dirsms.welcome.android.dir.messenger",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "pdf.converter.image.scanner.files",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "message.standardsms.partmessenger",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "mintleaf.message.messenger.tosms.ml",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "omg.documents.blue.pdfscanner",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "pdf.maker.scan.image.phone.scanner",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "prisms.texting.messenger.coolsms",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.gooders.pdfscanner.gp",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.powerful.phone.android.cleaner",
       "family": "Joker malware",
-      "description": "Joker malware \u2014 signs you up for paid services and steals your texts",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
       "source": "Public security reports (Dr.Web, SecneurX, CSIS, Zscaler, 2019-2021)"
     },
     {
       "package": "com.airft.ftrnsfr",
       "family": "Mandrake spyware",
-      "description": "Mandrake spyware \u2014 steals logins and passwords",
+      "description": "Mandrake spyware — steals logins and passwords",
       "source": "Kaspersky report, 2024"
     },
     {
       "package": "com.astro.dscvr",
       "family": "Mandrake spyware",
-      "description": "Mandrake spyware \u2014 steals logins and passwords",
+      "description": "Mandrake spyware — steals logins and passwords",
       "source": "Kaspersky report, 2024"
     },
     {
       "package": "com.shrp.sght",
       "family": "Mandrake spyware",
-      "description": "Mandrake spyware \u2014 steals logins and passwords",
+      "description": "Mandrake spyware — steals logins and passwords",
       "source": "Kaspersky report, 2024"
     },
     {
       "package": "com.cryptopulsing.browser",
       "family": "Mandrake spyware",
-      "description": "Mandrake spyware \u2014 steals logins and passwords",
+      "description": "Mandrake spyware — steals logins and passwords",
       "source": "Kaspersky report, 2024"
     },
     {
       "package": "com.brnmth.mtrx",
       "family": "Mandrake spyware",
-      "description": "Mandrake spyware \u2014 steals logins and passwords",
+      "description": "Mandrake spyware — steals logins and passwords",
       "source": "Kaspersky report, 2024"
     },
     {
       "package": "x.cpe",
       "family": "XCPE backdoor",
-      "description": "XCPE backdoor \u2014 takes over the device (system app, cannot be uninstalled)",
+      "description": "XCPE backdoor — takes over the device (system app, cannot be uninstalled)",
       "source": "Google Threat Intelligence Group report, Nov 2026"
     },
     {
       "package": "com.abc.nexus",
       "family": "XCPE backdoor",
-      "description": "XCPE backdoor \u2014 takes over the device (system app, cannot be uninstalled)",
+      "description": "XCPE backdoor — takes over the device (system app, cannot be uninstalled)",
       "source": "Google Threat Intelligence Group report, Nov 2026"
     },
     {
       "package": "com.android.sso.auth.handler",
       "family": "XCPE dropper",
-      "description": "XCPE dropper \u2014 disguised as a system app, downloads more malware",
+      "description": "XCPE dropper — disguised as a system app, downloads more malware",
       "source": "Google Threat Intelligence Group report, Nov 2026"
     },
     {
       "package": "com.android.system.ntp",
       "family": "XCPE dropper",
-      "description": "XCPE dropper \u2014 disguised as a system app, downloads more malware",
+      "description": "XCPE dropper — disguised as a system app, downloads more malware",
       "source": "Google Threat Intelligence Group report, Nov 2026"
     },
     {
       "package": "com.ota.service",
       "family": "XCPE",
-      "description": "XCPE \u2014 tied to ad fraud and a hosted backdoor",
+      "description": "XCPE — tied to ad fraud and a hosted backdoor",
       "source": "Google Threat Intelligence Group report, Nov 2026"
     },
     {
       "package": "com.newtv.cboxtv",
       "family": "XCPE",
-      "description": "XCPE \u2014 tied to ad fraud and a hosted backdoor",
+      "description": "XCPE — tied to ad fraud and a hosted backdoor",
       "source": "Google Threat Intelligence Group report, Nov 2026"
     },
     {
       "package": "com.oemservice",
       "family": "XCPE backdoor",
-      "description": "XCPE backdoor \u2014 takes over the device (system app, cannot be uninstalled)",
+      "description": "XCPE backdoor — takes over the device (system app, cannot be uninstalled)",
       "source": "Google Threat Intelligence Group report, Nov 2026"
     },
     {
       "package": "com.android.system.lite",
       "family": "Suspicious system app",
-      "description": "Suspicious system app \u2014 reported in a firmware supply-chain attack",
+      "description": "Suspicious system app — reported in a firmware supply-chain attack",
       "source": "OTX Midnight Mimosa pulse (firmware supply-chain campaign)"
     },
     {
       "package": "com.mobile.applock.en",
       "family": "Suspicious app",
-      "description": "Suspicious app \u2014 reported in a firmware supply-chain attack",
+      "description": "Suspicious app — reported in a firmware supply-chain attack",
       "source": "OTX Midnight Mimosa pulse (firmware supply-chain campaign)"
+    },
+    {
+      "package": "allready.taken.photobeauty.camera.timestamp",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "bloodhold.nypressure.mainheart.ratemy.mo.depulse.app.tracker.diary",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "cam.vanilla.snapp",
+      "family": "Facestealer",
+      "description": "Facestealer — steals Facebook logins with a fake login screen",
+      "source": "Zscaler ThreatLabz (Jul 2022)"
+    },
+    {
+      "package": "com.LPlocker.lockapps",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.adore.attached.message",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.akl.smspro.messenger",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.amagiczy.photo.editor",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.anaconda.brave",
+      "family": "Anatsa (TeaBot) banking trojan dropper",
+      "description": "Anatsa (TeaBot) banking trojan dropper — steals banking logins with fake login screens",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.balapp.smilewall.emoji",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.benqu.wuta",
+      "family": "Anatsa (TeaBot) banking trojan dropper",
+      "description": "Anatsa (TeaBot) banking trojan dropper — steals banking logins with fake login screens",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.bloodpressurechecker.tangjiang",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.cheery.message.sendsms",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.classcolor.formessenger.sic",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.clubbing.photos",
+      "family": "FluBot banking malware",
+      "description": "FluBot banking malware — steals banking logins and sends spam texts from your phone",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.colate.gthemekeyboard",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.colorsocial.message",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.contact.withme.texts",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.crown.personalmessage",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.custom.keyboardthemes.galaxiy",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.echatsms.messageos",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.exclusivez.alltranslate",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.file.recovefiles",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.fromamsms.atadvancedmmsopp",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.fromtoo2",
+      "family": "Coper banking trojan",
+      "description": "Coper banking trojan — fake Play Store app that takes over your phone",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.funie.messagremo",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.getmanytimes.richsmsthememessenge",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.gobacktheme.lovelyemojikeyboard",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.haixgoback.outsidetext.languagecameratransla",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.hmvoice.friendsms",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.imagecompress.android",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.imgtop.camtranslator",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.intensive.sound",
+      "family": "Anatsa (TeaBot) banking trojan dropper",
+      "description": "Anatsa (TeaBot) banking trojan dropper — steals banking logins with fake login screens",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.istyle.messagesty",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.itextsms.messagecoming",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.kylhavy.antivirus",
+      "family": "SharkBot banking trojan",
+      "description": "SharkBot banking trojan — steals banking logins and intercepts your texts",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.lbugkgtau.iuzdlpqzr",
+      "family": "Anatsa (TeaBot) banking trojan",
+      "description": "Anatsa (TeaBot) banking trojan — steals banking logins and takes over the phone",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.learningz.app.cool.messages",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.lilysmspro.lighting",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.maskteslary.messages",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.max.browser",
+      "family": "Anatsa (TeaBot) banking trojan dropper",
+      "description": "Anatsa (TeaBot) banking trojan dropper — steals banking logins with fake login screens",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.mbkristine8.cleanmaster",
+      "family": "SharkBot banking trojan",
+      "description": "SharkBot banking trojan — steals banking logins and intercepts your texts",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.message.game.india",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.mikijaki.documents.pdfreader.xlsx.csv.ppt.docs",
+      "family": "Anatsa (TeaBot) banking trojan dropper",
+      "description": "Anatsa (TeaBot) banking trojan dropper — steals banking logins with fake login screens",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.mnscan.minipdf",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.muchlensoka.pdfcreator",
+      "family": "Anatsa (TeaBot) banking trojan dropper",
+      "description": "Anatsa (TeaBot) banking trojan dropper — steals banking logins with fake login screens",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.painting.pointeditor.photo",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.peason.lovinglovemessage",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.premium.put.trustsms",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.proderstarler.pdfsignature",
+      "family": "Anatsa (TeaBot) banking trojan dropper",
+      "description": "Anatsa (TeaBot) banking trojan dropper — steals banking logins with fake login screens",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.ptx.textsms",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.qrdscannerratedx",
+      "family": "Coper banking trojan",
+      "description": "Coper banking trojan — intercepts your texts, keylogs, and takes over your phone",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.recollect.linkus",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.redtube.music",
+      "family": "FluBot banking malware",
+      "description": "FluBot banking malware — steals banking logins and sends spam texts from your phone",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.relax.relaxation.androidsms",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.relish.messengers",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.remindme.alram",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.sbdlsms.crazymessager.mmsrec",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.secure.android.manager",
+      "family": "Octo/Coper dropper",
+      "description": "Octo/Coper dropper — installs the banking trojan while pretending to be the Play Store",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.silentmenory.timcamera",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.sms.mms.message.ffei.free",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.soundly.galaxykeyboard",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.symbol.fonts.emojikeyboards",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.themes.bgphotokeyboard",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.toukyoursms.timemessages",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.training.memorygame",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.unpdf.scan.read.docscanuniver",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.userdb.customer",
+      "family": "Octo/Coper banking trojan",
+      "description": "Octo/Coper banking trojan — hidden app that forwards your texts and takes over your phone",
+      "source": "Public security reports"
+    },
+    {
+      "package": "com.whiteemojis.creativekeyboard.ledsloard",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.wuwan.pdfscan",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "com.zemoji.fontskeyboard",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "con.sms.fancy",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "exazth.message.send.text.sms",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "ismos.mmsyes.message.texthitext.bobpsms",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "lsstudio.pdfreader.powerfultool.allinonepdf.goodpdftools",
+      "family": "Anatsa (TeaBot) banking trojan dropper",
+      "description": "Anatsa (TeaBot) banking trojan dropper — steals banking logins with fake login screens",
+      "source": "Public security reports"
+    },
+    {
+      "package": "mesages.qtsms.messenger",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "messenger.itext.emoji.mesenger",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "moh.filemanagerrespdf",
+      "family": "Anatsa (TeaBot) banking trojan dropper",
+      "description": "Anatsa (TeaBot) banking trojan dropper — steals banking logins with fake login screens",
+      "source": "Public security reports"
+    },
+    {
+      "package": "myphotocom.allfasttranslate.transationtranslator",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "sms.ienjoy.joysms.message",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
+    },
+    {
+      "package": "start.me.messager",
+      "family": "Joker malware",
+      "description": "Joker malware — signs you up for paid services and steals your texts",
+      "source": "Zscaler ThreatLabz (Jul 2022, Sep 2020), Dr.Web, SecneurX, CSIS"
     }
   ],
   "hosts": [
-    "tpfl.oss-us-east-1.aliyuncs.com",
-    "buckts.oss-me-east-1.aliyuncs.com",
-    "dagmar.oss-us-east-1.aliyuncs.com",
-    "517-1305586011.cos.na-toronto.myqcloud.com",
-    "smas.oss-us-east-1.aliyuncs.com",
-    "61toolll.oss-us-east-1.aliyuncs.com",
     "512-1305586011.cos.na-ashburn.myqcloud.com",
+    "517-1305586011.cos.na-toronto.myqcloud.com",
+    "61toolll.oss-us-east-1.aliyuncs.com",
+    "abashkinokabashkinok.top",
+    "asqwnbvb.shop",
+    "barabashkinok.top",
     "blackdragon.oss-ap-southeast-5.aliyuncs.com",
     "blackdragon03.oss-ap-southeast-5.aliyuncs.com",
-    "tb-eu-jet.oss-eu-central-1.aliyuncs.com"
+    "buckts.oss-me-east-1.aliyuncs.com",
+    "busynow.store",
+    "ccnfddbvb.pics",
+    "dagmar.oss-us-east-1.aliyuncs.com",
+    "eendfbvb.sbs",
+    "givehotdog.com",
+    "giveme8.com",
+    "kcoffni.xyz",
+    "nbervbwe.monster",
+    "nbrtvbsd.mom",
+    "nbvb3954.fun",
+    "nbvbvber.makeup",
+    "nbvmnbbn.lol",
+    "nbvvvb.hair",
+    "node3.sanaminfotech.online",
+    "smas.oss-us-east-1.aliyuncs.com",
+    "tb-eu-jet.oss-eu-central-1.aliyuncs.com",
+    "tpfl.oss-us-east-1.aliyuncs.com",
+    "trustcats.com",
+    "xjuys.oss-accelerate.aliyuncs.com",
+    "zs8668.com"
+  ],
+  "hashes": [
+    {
+      "sha256": "02499a198a8be5e203b7929287115cc84d286fc6afdb1bc84f902e433a7961e4",
+      "family": "Coper banking trojan",
+      "description": "Coper banking trojan — intercepts your texts, keylogs, and takes over your phone",
+      "source": "Public security reports"
+    },
+    {
+      "sha256": "30937927e8891f8c0fd2c7b6be5fbc5a05011c34a7375e91aad384b82b9e6a67",
+      "family": "FluBot banking malware",
+      "description": "FluBot banking malware — steals banking logins and sends spam texts from your phone",
+      "source": "Public security reports"
+    },
+    {
+      "sha256": "446833e3f8b04d4c3c2d2288e456328266524e396adbfeba3769d00727481e80",
+      "family": "FluBot banking malware",
+      "description": "FluBot banking malware — steals banking logins and sends spam texts from your phone",
+      "source": "Public security reports"
+    },
+    {
+      "sha256": "554e71b4e5d2a172707b51edc8e0e22cba40858b69884e75228c12718c47e1ef",
+      "family": "Anatsa (TeaBot) banking trojan",
+      "description": "Anatsa (TeaBot) banking trojan — steals banking logins and takes over the phone",
+      "source": "Public security reports"
+    },
+    {
+      "sha256": "8c14d5bc5175c42c8dd65601b4964953f8179cfe5e627e5c952b6afd5ce7d39d",
+      "family": "FluBot banking malware",
+      "description": "FluBot banking malware — steals banking logins and sends spam texts from your phone",
+      "source": "Public security reports"
+    },
+    {
+      "sha256": "a601164199bbf14c5adf4d6a6d6c6de20f2ab35ec7301588bceb4ee7bb7d1fdc",
+      "family": "FluBot banking malware",
+      "description": "FluBot banking malware — steals banking logins and sends spam texts from your phone",
+      "source": "Public security reports"
+    },
+    {
+      "sha256": "bb85cd885fad625bcd2899577582bad17e0d1f010f687fc09cdeb8fe9cc6d3e1",
+      "family": "FluBot banking malware",
+      "description": "FluBot banking malware — steals banking logins and sends spam texts from your phone",
+      "source": "Public security reports"
+    },
+    {
+      "sha256": "da674198f1e37a291da420ee1fba917e5df1c5d59c05486949386604509b5c53",
+      "family": "FluBot banking malware",
+      "description": "FluBot banking malware — steals banking logins and sends spam texts from your phone",
+      "source": "Public security reports"
+    }
   ]
 }
